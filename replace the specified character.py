@@ -1,0 +1,5 @@
+main=input("enter a sentence:")
+main2=input("enter the replace character")
+main3=input("enter the replace character")
+re=main.replace(main2,main3)
+print(re)
